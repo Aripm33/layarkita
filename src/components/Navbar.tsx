@@ -8,7 +8,7 @@ export default function Navbar() {
   const close = () => setOpen(false)
   return (
     <header className="navbar">
-      <NavLink to="/" className="brand" onClick={close}>Layar<span>Kita</span></NavLink>
+      <NavLink to="/" className="brand" onClick={close}>Film <span>R!P </span>ah</NavLink>
       <button className="menu-btn" aria-expanded={open} onClick={() => setOpen(!open)}>Menu</button>
       <nav className={open ? 'nav open' : 'nav'}>
         <NavLink to="/" end onClick={close}>Beranda</NavLink>
